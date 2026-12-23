@@ -784,7 +784,7 @@ export default function SafediXWebsite() {
                 content: 'bharatnestconsumer@gmail.com',
                 href: 'mailto:bharatnestconsumer@gmail.com'
               },
-              { icon: <MapPin className="w-6 sm:w-8 h-6 sm:h-8 text-teal-600" />, title: 'Visit Us', content: 'Bharthnest Industries', href: 'https://www.google.com/maps?q=19.0101337,73.0336838' }
+              { icon: <MapPin className="w-6 sm:w-8 h-6 sm:h-8 text-teal-600" />, title: 'Visit Us', content: 'Bharthnest Industries', href: 'https://www.google.com/maps?q=19.058590,73.025948' }
             ].map((item, idx) => (
               <div
                 key={idx}
